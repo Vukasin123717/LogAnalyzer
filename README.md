@@ -1,7 +1,4 @@
 # LogAnalyzer
-C++ console application for parsing and analyzing log files
-
-# LogAnalyzer
 
 Konzolna C++ aplikacija za parsiranje i analizu log fajlova.
 
