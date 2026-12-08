@@ -1,0 +1,8 @@
+2026-11-29 14:01:12 [INFO] Server pokrenut na portu 8080
+2026-11-29 14:02:05 [INFO] Korisnik marko se ulogovao
+2026-11-29 14:03:40 [WARNING] Spor odgovor baze podataka (1200ms)
+2026-11-29 14:04:11 [ERROR] Neuspesna konekcija na bazu: timeout
+2026-11-29 14:05:00 [INFO] Korisnik ana je narucila voznju
+2026-11-29 14:05:32 [WARNING] Memorija na 85% zauzeca
+2026-11-29 14:06:15 [ERROR] Pad servisa za placanje
+2026-11-29 14:07:01 [INFO] Korisnik marko se izlogovao

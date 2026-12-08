@@ -1,0 +1,10 @@
+
+--- STATISTIKA ---
+Ukupno linija: 8
+Ukupno Info: 4
+Ukupno Warning: 2
+Ukupno Error: 2
+
+--- PRONADJENE LINIJE (2) ---
+2026-11-29 14:02:05 [INFO] Korisnik marko se ulogovao
+2026-11-29 14:07:01 [INFO] Korisnik marko se izlogovao

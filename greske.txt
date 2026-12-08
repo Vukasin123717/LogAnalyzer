@@ -1,0 +1,10 @@
+
+--- STATISTIKA ---
+Ukupno linija: 8
+Ukupno Info: 4
+Ukupno Warning: 2
+Ukupno Error: 2
+
+--- PRONADJENE LINIJE (2) ---
+2026-11-29 14:04:11 [ERROR] Neuspesna konekcija na bazu: timeout
+2026-11-29 14:06:15 [ERROR] Pad servisa za placanje
